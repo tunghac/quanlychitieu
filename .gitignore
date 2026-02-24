@@ -1,0 +1,51 @@
+# ======================
+# NODE MODULES
+# ======================
+node_modules/
+api/node_modules/
+MyApp/node_modules/
+
+# ======================
+# ENV FILES (quan trọng)
+# ======================
+.env
+api/.env
+MyApp/.env
+
+# ======================
+# LOG FILES
+# ======================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ======================
+# REACT NATIVE
+# ======================
+MyApp/android/.cxx/
+MyApp/android/app/build/
+MyApp/android/build/
+MyApp/ios/build/
+MyApp/ios/Pods/
+MyApp/.expo/
+
+# ======================
+# CACHE
+# ======================
+.cache/
+dist/
+build/
+coverage/
+
+# ======================
+# OS FILES
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# IDE
+# ======================
+.vscode/
+.idea/
